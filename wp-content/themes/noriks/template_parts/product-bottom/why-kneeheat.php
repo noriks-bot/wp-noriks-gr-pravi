@@ -1,10 +1,8 @@
 <?php
 /**
- * product-bottom: NORIKS KneeHeat — grijac, kompresija i masaza koljena (orto-kneeheat) — trg GR.
- *
- * Sve sekcije su LIJEVO/DESNO (slika + tekst), po referentnoj stranici
- * (getmendable.com / Knee Triple Therapy Recovery System). Nikad slika na sredini.
- * Recenzije i FAQ renderira zajednicki reviews.php.
+ * product-bottom: NORIKS KneeHeat — grijac i masaza koljena (orto-kneeheat).
+ * Sekcije LIJEVO/DESNO (slika + tekst). Bez zdravstvenih tvrdnji (29. 11. 2026).
+ * Recenzije i FAQ renderira zajednicki dio stranice.
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -30,7 +28,7 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
 <section class="nkh-sec nkh-light">
   <div class="nkh-wrap">
     <p class="nkh-eyebrow nkh-center">Πώς λειτουργεί</p>
-    <h2 class="nkh-h2 nkh-center">Ανακούφιση σε 3 απλά βήματα</h2>
+    <h2 class="nkh-h2 nkh-center">3 απλά βήματα</h2>
     <p class="nkh-lead nkh-center">Χωρίς ρυθμίσεις, χωρίς εφαρμογή, χωρίς περίπλοκη ρουτίνα. Τοποθετήστε το, πατήστε το κουμπί και συνεχίστε τη μέρα σας.</p>
     <div class="nkh-steps3">
       <div class="nkh-step3">
@@ -44,7 +42,7 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
         <?php echo $kh_vid( 'kh-step-2.mp4', 'kh-step-2.jpg', 'Έναρξη της συνεδρίας με ένα κουμπί' ); ?>
         <div class="nkh-step3-txt">
           <p class="nkh-step3-h"><span>2</span> Πατήστε το κουμπί</p>
-          <p>Ένα κουμπί ξεκινά και τις τρεις θεραπείες — θερμότητα, συμπίεση και δόνηση — για ακριβώς 12 λεπτά.</p>
+          <p>Ένα κουμπί ξεκινά τη θέρμανση και τη δόνηση — για ακριβώς 12 λεπτά.</p>
         </div>
       </div>
       <div class="nkh-step3">
@@ -58,45 +56,13 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
   </div>
 </section>
 
-<!-- 2) Zacaran krug — video -->
-<section class="nkh-sec nkh-white">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-bol.mp4', 'kh-vid-bol.jpg', 'Πόνος και δυσκαμψία στο γόνατο' ); ?></div>
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Σπάστε τον φαύλο κύκλο. Το γόνατό σας είναι έτοιμο για πραγματική ανακούφιση.</h2>
-      <p>Ο θαμπός πόνος, η δυσκαμψία όταν σηκώνεστε, το προσεκτικό βήμα πριν κατεβείτε τις σκάλες — αυτά είναι σημάδια ενός ιστού που για χρόνια «πεινάει» σιωπηλά. Η απάντηση δεν είναι ακόμη ένα χάπι, αλλά η αποκατάσταση της ροής του αίματος στην άρθρωση.</p>
-      <ul class="nkh-tri">
-        <li><strong>12 λεπτά την ημέρα:</strong> αποκατάσταση της ροής και χαλάρωση της έντασης, χωρίς χάπια.</li>
-        <li><strong>Ανανέωση και αποκατάσταση:</strong> η θερμότητα διαστέλλει τα αγγεία, η συμπίεση μειώνει το πρήξιμο, η δόνηση χαλαρώνει τη δυσκαμψία — όλα σε μία συνεδρία.</li>
-        <li><strong>Κίνηση χωρίς υπολογισμούς:</strong> σκάλες χωρίς σχεδιασμό, κάθισμα στον κήπο, το εγγόνι στην αγκαλιά.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- Osjetite razliku — video desno -->
-<section class="nkh-sec nkh-light">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Νιώστε τη διαφορά: η διαρκής ανακούφιση ξεκινά σήμερα</h2>
-      <p>Όχι μια σύντομη ηρεμία, αλλά μια αλλαγή που θα προσέξετε. <strong>Οι περισσότεροι χρήστες νιώθουν πραγματική διαφορά μέσα στις πρώτες 7 έως 14 ημέρες</strong> τακτικής χρήσης. Η πρωινή δυσκαμψία υποχωρεί και το κατέβασμα της σκάλας παύει να είναι υπολογισμός.</p>
-      <ul class="nkh-tri">
-        <li><strong>Λιγότερη δυσκαμψία και πίεση:</strong> μειώνει την ένταση και το πρήξιμο που συντηρούν τις ενοχλήσεις.</li>
-        <li><strong>Καλύτερη κυκλοφορία:</strong> επαναφέρει τη ροή στους βαθύτερους ιστούς του γονάτου — εκεί όπου πραγματικά δημιουργείται το πρόβλημα.</li>
-        <li><strong>Όλα στο σπίτι:</strong> χωρίς μετακινήσεις για θεραπείες και χωρίς αναμονή για ραντεβού.</li>
-      </ul>
-    </div>
-    <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-zglob.mp4', 'kh-vid-zglob.jpg', 'Η άρθρωση του γονάτου' ); ?></div>
-  </div>
-</section>
-
-<!-- Pametna tehnologija — video lijevo -->
+<!-- 2) Toplina i vibracija — video lijevo -->
 <section class="nkh-sec nkh-white">
   <div class="nkh-wrap nkh-row">
     <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-led.mp4', 'kh-vid-led.jpg', 'Θερμαντικά στοιχεία στο περιτύλιγμα' ); ?></div>
-        <div class="nkh-copy">
-      <h2 class="nkh-h2">Έξυπνη τεχνολογία για τους βαθύτερους ιστούς</h2>
-      <p>Προσαρμόστε το NORIKS KneeHeat στο γόνατό σας: <strong>3 επίπεδα θερμότητας</strong>, <strong>3 λειτουργίες δόνησης</strong> και <strong>κυκλική συμπίεση</strong>. Χωρίς καλώδιο, ένα κουμπί, δώδεκα λεπτά.</p>
+    <div class="nkh-copy">
+      <h2 class="nkh-h2">Θερμότητα και δόνηση στα μέτρα σας</h2>
+      <p>Προσαρμόστε το NORIKS KneeHeat στις προτιμήσεις σας: <strong>3 επίπεδα θερμότητας</strong> και <strong>3 λειτουργίες δόνησης</strong>. Χωρίς καλώδιο, ένα κουμπί, δώδεκα λεπτά.</p>
       <ul class="nkh-tri">
         <li><strong>Πάντα έτοιμο:</strong> ασύρματη λειτουργία και φόρτιση με καλώδιο USB-C.</li>
         <li><strong>Φορητό:</strong> είναι ελαφρύ και χωράει στην τσάντα — χρησιμοποιήστε το όπου κι αν βρίσκεστε.</li>
@@ -106,69 +72,35 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
   </div>
 </section>
 
-
-<!-- 2) Trostruka metoda — slika desno -->
+<!-- 3) Znacajke uredaja — slika desno -->
 <section class="nkh-sec nkh-light">
   <div class="nkh-wrap nkh-row">
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Τρεις θεραπείες σε μία συνεδρία</h2>
-      <p>Η θέρμανση, η συμπίεση και η δόνηση δεν λειτουργούν η μία μετά την άλλη, αλλά ταυτόχρονα — γι' αυτό μία συνεδρία διαρκεί μόνο 12 λεπτά.</p>
-      <ul class="nkh-tri">
-        <li><strong>Η θερμότητα έως 42 °C</strong> διαστέλλει τα αιμοφόρα αγγεία και μαλακώνει τον δύσκαμπτο ιστό γύρω από την άρθρωση.</li>
-        <li><strong>Η συμπίεση με αέρα</strong> σφίγγει και χαλαρώνει ρυθμικά, απομακρύνει το συσσωρευμένο υγρό και φέρνει φρέσκο αίμα.</li>
-        <li><strong>Το μασάζ με δόνηση 60 Hz</strong> χαλαρώνει την ένταση και τη δυσκαμψία που κρατά το γόνατο «κλειδωμένο».</li>
-      </ul>
-      <p class="nkh-note">Σε αντίθεση με τις συσκευές TENS, που απλώς καλύπτουν το σήμα του πόνου, το KneeHeat δρα στους βαθύτερους ιστούς.</p>
-    </div>
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-04-metoda.jpg', 'Τριπλή μέθοδος: θερμότητα, συμπίεση και δόνηση' ); ?></div>
-  </div>
-</section>
-
-
-<!-- 4) Značajke uređaja — slika desno -->
-<section class="nkh-sec nkh-white">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-11-znacajke.jpg', 'Χαρακτηριστικά της συσκευής NORIKS KneeHeat' ); ?></div>
     <div class="nkh-copy">
       <h2 class="nkh-h2">Φτιαγμένο για να φοριέται, όχι για το συρτάρι</h2>
       <p>Ο πίνακας ελέγχου είναι στην εξωτερική πλευρά, στο χέρι σας: <strong>ένα άγγιγμα αλλάζει το επίπεδο θερμότητας</strong>, ένα άλλο τη λειτουργία δόνησης. Χωρίς μενού και χωρίς εφαρμογή που πρέπει να ψάχνετε στο σκοτάδι.</p>
       <p>Το περιτύλιγμα κλείνει με δύο ιμάντες, οπότε διαλέγετε εσείς πόσο σφιχτά — πιο χαλαρά όταν κάθεστε, πιο σφιχτά όταν περπατάτε στο σπίτι. Η συσκευή μένει στη θέση της και δεν γυρίζει γύρω από το πόδι.</p>
       <p class="nkh-strong">Είναι ασύρματη και φορτίζει με καλώδιο USB-C· μία φόρτιση αρκεί για πολλές συνεδρίες, οπότε σας ακολουθεί στη δουλειά ή σε ταξίδι.</p>
     </div>
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-11-znacajke.jpg', 'Χαρακτηριστικά της συσκευής NORIKS KneeHeat' ); ?></div>
   </div>
 </section>
 
-<!-- 5) Što je u paketu — slika lijevo -->
-<section class="nkh-sec nkh-light">
+<!-- 4) Sto je u paketu — slika lijevo -->
+<section class="nkh-sec nkh-white">
   <div class="nkh-wrap nkh-row">
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-13-dodaci.jpg', 'Περιεχόμενο συσκευασίας NORIKS KneeHeat' ); ?></div>
     <div class="nkh-copy">
       <h2 class="nkh-h2">Τι περιλαμβάνει η συσκευασία</h2>
       <ul class="nkh-pack">
-        <li><strong>Συσκευή NORIKS KneeHeat</strong> — περιτύλιγμα με θέρμανση, συμπίεση και δόνηση</li>
+        <li><strong>Συσκευή NORIKS KneeHeat</strong> — περιτύλιγμα με θέρμανση και δόνηση</li>
         <li><strong>Πλεκτό καλώδιο USB-C</strong> για φόρτιση</li>
         <li><strong>Ιμάντας προέκτασης</strong> για μεγαλύτερες περιφέρειες ποδιού</li>
         <li><strong>2 χρόνια εγγύηση αντικατάστασης</strong></li>
       </ul>
     </div>
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-07-unboxing-h.jpg', 'Περιεχόμενο συσκευασίας NORIKS KneeHeat' ); ?></div>
   </div>
 </section>
 
-
-<!-- 7) Liječnik — slika desno -->
-<section class="nkh-sec nkh-white">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-02-lijecnik.jpg', 'Σύσταση ορθοπεδικού' ); ?></div>
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Σχεδιασμένο για καθημερινή άνεση και κίνηση</h2>
-      <p class="nkh-quote">«Στα χρόνια προβλήματα γονάτου μετά τα 45, αξίζει περισσότερο ό,τι μπορεί κανείς να κάνει κάθε μέρα στο σπίτι. Η θερμότητα, η συμπίεση και η δόνηση μαζί επαναφέρουν τη ροή στον ιστό — και αυτή είναι η βάση πάνω στην οποία λειτουργούν όλα τα υπόλοιπα.»</p>
-      <p class="nkh-sign">Δρ. Μάρκος Παπαδόπουλος, ορθοπεδικός</p>
-    </div>
-  </div>
-</section>
-
-<!-- 8) Dodaci i jamstvo — slika lijevo -->
-<!-- 9) Jamstvo — slika desno -->
 <style>
 .nkh-sec { padding: 46px 0; }
 .nkh-light { background: #f3f0ea; color: #1f2a37; }
