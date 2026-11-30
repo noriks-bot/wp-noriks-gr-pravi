@@ -1065,6 +1065,8 @@ $is_mixed_bundle = has_term( array( 'set','orto-starter','orto-majica-bokserica'
         'snug' => array( 'noriks-snug.pdf', 'NORIKS Snug — μαξιλάρι σώματος σε σχήμα S' ),
         'hyd' => array( 'noriks-hyd.pdf', 'NORIKS HYD — μπουκάλι για νερό υδρογόνου με ηλεκτρόλυση PEM' ),
         'winecooler' => array( 'noriks-winecooler.pdf', 'NORIKS WineCooler — ψύκτης κρασιού με στόμιο σερβιρίσματος' ),
+        'shiftclog' => array( 'noriks-shiftclog.pdf', 'NORIKS ShiftClog — σαμπό εργασίας με μαλακή σόλα' ),
+        'shapeshorts' => array( 'noriks-shapeshorts.pdf', 'NORIKS ShapeShorts — ανδρικό σορτς συμπίεσης με ψηλή μέση' ),
     );
     $noriks_manual = null;
     if ( function_exists('noriks_is_type') ) {
