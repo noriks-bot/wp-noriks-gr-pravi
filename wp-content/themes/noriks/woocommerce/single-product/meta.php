@@ -224,6 +224,23 @@ $is_mixed_bundle = has_term( array( 'set','orto-starter','orto-majica-bokserica'
 <!-- my thre icons content -->
 
 
+<?php if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) : // ShiftClog: ikone klomp namesto ikon oblacil (pristajanje/zracnost), kot HR
+  $nsc_ik = get_template_directory_uri() . '/img/shiftclog/'; ?>
+<div class="features">
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-1.svg' ); ?>" alt="">
+      <p>Μαλακή σόλα</p>
+    </div>
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-2.svg' ); ?>" alt="">
+      <p>Φαρδιά μύτη</p>
+    </div>
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-3.svg' ); ?>" alt="">
+      <p>Αντιολισθητική σόλα</p>
+    </div>
+  </div>
+<?php else : ?>
 <div class="features">
     <div class="feature-card">
       <img src="<?php echo get_field("singlepp_icon_img1","option"); ?>" alt="Perfect Fit">
@@ -238,6 +255,7 @@ $is_mixed_bundle = has_term( array( 'set','orto-starter','orto-majica-bokserica'
        <p><?php echo get_field("singlepp_icon_t3","option"); ?></p>
     </div>
   </div>
+<?php endif; // shiftclog ?>
 
 
 <style>
@@ -520,6 +538,10 @@ $is_mixed_bundle = has_term( array( 'set','orto-starter','orto-majica-bokserica'
 
                 Το <strong>NORIKS Slim</strong> είναι ψηλόμεσο σλιπ σμίλευσης. Η φαρδιά ζώνη περνά χιαστί πάνω από την κοιλιά και συνεχίζει στους γοφούς και στην πλάτη, έτσι η πίεση κατανέμεται γύρω από όλη τη μέση αντί να σφίγγει σε μία γραμμή.<br><br>Η κοιλιά λειαίνεται, η μέση δείχνει πιο λεπτή και τα ρούχα πέφτουν πιο ίσια — χωρίς πτυχές πάνω από το παντελόνι και χωρίς τελείωμα που φαίνεται κάτω από το φόρεμα.<br><br>Η πλέξη είναι λεπτή, απαλή και αναπνέει, με ελαστικά διχτυωτά ένθετα και βαμβακερή επένδυση. Το σλιπ δεν τυλίγεται προς τα κάτω και δεν γλιστράει μέσα στη μέρα, οπότε το φοράτε το πρωί και το ξεχνάτε ως το βράδυ.<br><br>Διατίθεται σε έξι χρώματα (μαύρο, χρώμα δέρματος, σκούρο μπλε, λιλά, φούξια και δαμασκηνί) και σε μεγέθη από XS έως 5XL. Επιλέξτε μέγεθος με βάση την περιφέρεια της μέσης· αν είστε ανάμεσα σε δύο μεγέθη, πάρτε το μεγαλύτερο.
 
+         <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
+
+                <?php global $product; $noriks_p = ( $product instanceof WC_Product ) ? $product : wc_get_product( get_the_ID() ); echo $noriks_p ? wp_kses_post( wpautop( $noriks_p->get_description() ) ) : ''; ?>
+
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ): ?>
 
                 Οι NORIKS Tradesman είναι χοντρές κάλτσες εργασίας από μπαμπού για όλους όσοι στέκονται και περπατούν όλη μέρα με μπότες εργασίας – στο εργοτάξιο, στην αποθήκη, στο συνεργείο ή έξω τον χειμώνα. Το μαλακό μαξιλάρωμα απαλύνει κάθε βήμα στο μπετόν και στο παγωμένο έδαφος, η ενισχυμένη φτέρνα και τα δάχτυλα αντέχουν τις σκληρές μπότες, ενώ η ταινία καμάρας και η διπλή μανσέτα κρατούν την κάλτσα στη θέση της όλη τη βάρδια.<br><br><strong>Σύνθεση:</strong> 56 % λυοσέλ από μπαμπού, 38 % νάιλον, 6 % ελαστάν – αντιστέκονται φυσικά στις δυσάρεστες μυρωδιές, απομακρύνουν την υγρασία και είναι πολύ μαλακές στο δέρμα. <strong>Κατασκευή:</strong> στήριξη αστραγάλου 360°, ταινία καμάρας, μαξιλάρωμα, διχτυωτός αερισμός, διπλή μανσέτα με γλωττίδα, ενισχυμένη φτέρνα. Ύψος: κλασικό, περίπου 18 cm από τη φτέρνα ως το χείλος.<br><br><strong>Μεγέθη (νούμερο παπουτσιού EU):</strong> 39–42, 43–45, 46–49. Χρώμα: μαύρο. <strong>Φροντίδα:</strong> πλύνετε σε κρύο νερό, στεγνώστε στον αέρα.<br><br>Με τη NORIKS έχετε 30 ημέρες για επιστροφή χρημάτων, δωρεάν αποστολή άνω των 70 € και πληρωμή με αντικαταβολή.
@@ -762,6 +784,34 @@ $is_mixed_bundle = has_term( array( 'set','orto-starter','orto-majica-bokserica'
             <p style="margin:14px 0 0;line-height:1.6;"><strong>Πώς να μετρήσετε:</strong> τυλίξτε τη μεζούρα γύρω από το πιο στενό σημείο του κορμού, λίγο πάνω από τον αφαλό. Η μεζούρα να είναι οριζόντια και εφαρμοστή, αλλά όχι σφιχτή.</p>
           </div>
 
+    <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
+
+          <div class="noriks-size">
+            <p style="margin:0 0 14px;line-height:1.6;">Επιλέξτε μέγεθος με βάση το <strong>νούμερο παπουτσιού σας (EU)</strong>. Τα σαμπό είναι unisex.</p>
+            <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead>
+                <tr style="background:#a9683f;color:#fff;">
+                  <th style="padding:9px 8px;text-align:left;">Μέγεθος</th>
+                  <th style="padding:9px 8px;text-align:left;">Νούμερο παπουτσιού (EU)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <?php foreach ( noriks_shiftclog_sizes() as $i => $r ) :
+                  $bg = ( $i % 2 ) ? '#fdf8f5' : '#fff'; ?>
+                  <tr style="background:<?php echo $bg; ?>;border-bottom:1px solid #eee;">
+                    <?php foreach ( $r as $j => $c ) : ?>
+                    <td style="padding:9px 8px;<?php echo $j ? '' : 'font-weight:700;white-space:nowrap;'; ?>"><?php echo esc_html( $c ); ?></td>
+                    <?php endforeach; ?>
+                  </tr>
+                <?php endforeach; ?>
+              </tbody>
+            </table>
+            </div>
+            <p style="margin:12px 0 0;line-height:1.6;">Ανάμεσα σε δύο μεγέθη; Πάρτε το μεγαλύτερο.</p>
+            <p style="margin:14px 0 0;line-height:1.6;">Αν το μέγεθος δεν σας ταιριάζει, έχετε 30 ημέρες για επιστροφή ή αλλαγή.</p>
+          </div>
+
     <?php elseif( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ): ?>
 
           <div class="noriks-size">
@@ -880,7 +930,7 @@ $is_mixed_bundle = has_term( array( 'set','orto-starter','orto-majica-bokserica'
 
 
     <!-- 3 - savjeti za pranje--> <!-- κρυμμένο και στο kidsnest -->
-    <?php if ( ( ! ( function_exists('noriks_is_type') && ( noriks_is_type('ortopas', $current_product_id) || noriks_is_type('bunion', $current_product_id) || noriks_is_type('fisiorest', $current_product_id) || noriks_is_type('norikshers', $current_product_id) || noriks_is_type('ortopedski-jastuk', $current_product_id) || noriks_is_type('kidsnest', $current_product_id) ) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) ) : // δεν υπάρχουν οδηγίες πλυσίματος για ζώνη/bunion/fisiorest + norikshers + ortopedski jastuk + kidsnest ?>
+    <?php if ( ( ! ( function_exists('noriks_is_type') && ( noriks_is_type('ortopas', $current_product_id) || noriks_is_type('bunion', $current_product_id) || noriks_is_type('fisiorest', $current_product_id) || noriks_is_type('norikshers', $current_product_id) || noriks_is_type('ortopedski-jastuk', $current_product_id) || noriks_is_type('kidsnest', $current_product_id) ) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) ) : // δεν υπάρχουν οδηγίες πλυσίματος για ζώνη/bunion/fisiorest + norikshers + ortopedski jastuk + kidsnest ?>
     <div class="accordion-item">
       <div class="accordion-header" onclick="toggleAccordion(this)">
         <h3><?php echo get_field("singlepp_acc_h_2","options"); ?></h3>
