@@ -218,7 +218,7 @@ $is_mixed_bundle = has_term( array( 'set','orto-starter','orto-majica-bokserica'
 
 
 
-<?php if( !$is_boxers && !$is_carape ): ?>
+<?php if( !$is_boxers && !$is_carape && ! ( function_exists('noriks_port6_tip') && noriks_port6_tip( $current_product_id ) ) ): ?>
 
 
 <!-- my thre icons content -->
@@ -538,7 +538,7 @@ $is_mixed_bundle = has_term( array( 'set','orto-starter','orto-majica-bokserica'
 
                 Το <strong>NORIKS Slim</strong> είναι ψηλόμεσο σλιπ σμίλευσης. Η φαρδιά ζώνη περνά χιαστί πάνω από την κοιλιά και συνεχίζει στους γοφούς και στην πλάτη, έτσι η πίεση κατανέμεται γύρω από όλη τη μέση αντί να σφίγγει σε μία γραμμή.<br><br>Η κοιλιά λειαίνεται, η μέση δείχνει πιο λεπτή και τα ρούχα πέφτουν πιο ίσια — χωρίς πτυχές πάνω από το παντελόνι και χωρίς τελείωμα που φαίνεται κάτω από το φόρεμα.<br><br>Η πλέξη είναι λεπτή, απαλή και αναπνέει, με ελαστικά διχτυωτά ένθετα και βαμβακερή επένδυση. Το σλιπ δεν τυλίγεται προς τα κάτω και δεν γλιστράει μέσα στη μέρα, οπότε το φοράτε το πρωί και το ξεχνάτε ως το βράδυ.<br><br>Διατίθεται σε έξι χρώματα (μαύρο, χρώμα δέρματος, σκούρο μπλε, λιλά, φούξια και δαμασκηνί) και σε μεγέθη από XS έως 5XL. Επιλέξτε μέγεθος με βάση την περιφέρεια της μέσης· αν είστε ανάμεσα σε δύο μεγέθη, πάρτε το μεγαλύτερο.
 
-         <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shapeshorts', $current_product_id) ): ?>
+         <?php elseif( function_exists('noriks_is_type') && ( noriks_is_type('shapeshorts', $current_product_id) || ( function_exists('noriks_port6_tip') && noriks_port6_tip( $current_product_id ) ) ) ): ?>
 
                 <?php global $product; $noriks_p = ( $product instanceof WC_Product ) ? $product : wc_get_product( get_the_ID() ); echo $noriks_p ? wp_kses_post( wpautop( $noriks_p->get_description() ) ) : ''; ?>
 
@@ -788,6 +788,33 @@ $is_mixed_bundle = has_term( array( 'set','orto-starter','orto-majica-bokserica'
             <p style="margin:14px 0 0;line-height:1.6;"><strong>Πώς να μετρήσετε:</strong> τυλίξτε τη μεζούρα γύρω από το πιο στενό σημείο του κορμού, λίγο πάνω από τον αφαλό. Η μεζούρα να είναι οριζόντια και εφαρμοστή, αλλά όχι σφιχτή.</p>
           </div>
 
+    <?php elseif( function_exists('noriks_port6_tabela') && noriks_port6_tabela( $current_product_id ) ): $noriks_p6 = noriks_port6_tabela( $current_product_id ); ?>
+
+          <div class="noriks-size">
+            <p style="margin:0 0 14px;line-height:1.6;"><?php echo wp_kses_post( $noriks_p6['uvod'] ); ?></p>
+            <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead>
+                <tr style="background:#a9683f;color:#fff;">
+                  <?php foreach ( $noriks_p6['glava'] as $noriks_gl ) : ?><th style="padding:9px 8px;text-align:left;"><?php echo esc_html( $noriks_gl ); ?></th><?php endforeach; ?>
+                </tr>
+              </thead>
+              <tbody>
+                <?php foreach ( $noriks_p6['vrstice'] as $i => $r ) :
+                  $bg = ( $i % 2 ) ? '#fdf8f5' : '#fff'; ?>
+                  <tr style="background:<?php echo $bg; ?>;border-bottom:1px solid #eee;">
+                    <?php foreach ( $r as $j => $c ) : ?>
+                    <td style="padding:9px 8px;<?php echo $j ? '' : 'font-weight:700;white-space:nowrap;'; ?>"><?php echo esc_html( $c ); ?></td>
+                    <?php endforeach; ?>
+                  </tr>
+                <?php endforeach; ?>
+              </tbody>
+            </table>
+            </div>
+            <?php if ( $noriks_p6['opomba'] ) : ?><p style="margin:12px 0 0;line-height:1.6;"><?php echo wp_kses_post( $noriks_p6['opomba'] ); ?></p><?php endif; ?>
+            <p style="margin:14px 0 0;line-height:1.6;">Αν το μέγεθος δεν σας ταιριάζει, έχετε 30 ημέρες για επιστροφή ή αλλαγή.</p>
+          </div>
+
     <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shapeshorts', $current_product_id) ): ?>
 
           <div class="noriks-size">
@@ -961,7 +988,7 @@ $is_mixed_bundle = has_term( array( 'set','orto-starter','orto-majica-bokserica'
 
 
     <!-- 3 - savjeti za pranje--> <!-- κρυμμένο και στο kidsnest -->
-    <?php if ( ( ! ( function_exists('noriks_is_type') && ( noriks_is_type('ortopas', $current_product_id) || noriks_is_type('bunion', $current_product_id) || noriks_is_type('fisiorest', $current_product_id) || noriks_is_type('norikshers', $current_product_id) || noriks_is_type('ortopedski-jastuk', $current_product_id) || noriks_is_type('kidsnest', $current_product_id) ) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts', $current_product_id) ) ) : // δεν υπάρχουν οδηγίες πλυσίματος για ζώνη/bunion/fisiorest + norikshers + ortopedski jastuk + kidsnest ?>
+    <?php if ( ( ! ( function_exists('noriks_is_type') && ( noriks_is_type('ortopas', $current_product_id) || noriks_is_type('bunion', $current_product_id) || noriks_is_type('fisiorest', $current_product_id) || noriks_is_type('norikshers', $current_product_id) || noriks_is_type('ortopedski-jastuk', $current_product_id) || noriks_is_type('kidsnest', $current_product_id) ) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) && ! ( function_exists('noriks_is_type') && ( noriks_is_type('shapeshorts', $current_product_id) || ( function_exists('noriks_port6_tip') && noriks_port6_tip( $current_product_id ) ) ) ) ) : // δεν υπάρχουν οδηγίες πλυσίματος για ζώνη/bunion/fisiorest + norikshers + ortopedski jastuk + kidsnest ?>
     <div class="accordion-item">
       <div class="accordion-header" onclick="toggleAccordion(this)">
         <h3><?php echo get_field("singlepp_acc_h_2","options"); ?></h3>

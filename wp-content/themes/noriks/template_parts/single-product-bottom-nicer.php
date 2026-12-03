@@ -49,6 +49,18 @@ if ( function_exists( 'noriks_is_type' ) ) {
         get_template_part( 'template_parts/product-bottom/why-shiftclog' );
     } elseif ( noriks_is_type( 'shapeshorts' ) ) {
         get_template_part( 'template_parts/product-bottom/why-shapeshorts' );
+    } elseif ( noriks_is_type( 'tank' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-tank' );
+    } elseif ( noriks_is_type( 'utilitypants' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-utilitypants' );
+    } elseif ( noriks_is_type( 'puretitan' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-puretitan' );
+    } elseif ( noriks_is_type( 'gordura' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-gordura' );
+    } elseif ( noriks_is_type( 'leash' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-leash' );
+    } elseif ( noriks_is_type( 'kneesleeve' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-kneesleeve' );
     } elseif ( noriks_is_type( 'slim' ) ) {
         get_template_part( 'template_parts/product-bottom/why-slim' );
     } elseif ( noriks_is_type( 'kneefix' ) ) {
@@ -305,7 +317,7 @@ if (  has_term( array( 'orto-majice', 'orto-majice', 'mplouzoakia', 't-shirts', 
       <!--<h4 style="" class="highlight"><?php echo get_field("singlepp_content_standard_reviews_t1","options"); ?></h4>-->
       <h1 style="color:black;     margin-bottom: 4px;">
 
-          <?php if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Δεν είστε ο μόνος που το πουκάμισο και το μπλουζάκι δεν κάθονται καλά λόγω κοιλιάς.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Δεν είστε οι μόνοι που οι πατούσες τους καίνε μετά από μια μεγάλη βάρδια.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Δεν είστε η μόνη που ψάχνει μια λεία γραμμή κάτω από τα ρούχα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Δεν είστε ο μόνος που τα πόδια του ανυπομονούν για ξεκούραση μετά από μια ολόκληρη βάρδια με μπότες εργασίας.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Δεν είστε οι μόνοι που τα πόδια τους καίγονται μετά από μια ολόκληρη βάρδια όρθιοι.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>
+          <?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Δεν είστε οι μόνες που βαρεθήκατε τις τιράντες που κόβουν τους ώμους.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Δεν είστε οι μόνοι που χρειάζεστε παντελόνι εργασίας που αντέχει όλη μέρα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Δεν είστε οι μόνοι που βαρεθήκατε να τρίβετε καμένα φαγητά και να αγοράζετε νέο τηγάνι κάθε δύο χρόνια.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Δεν είστε οι μόνες που ψάχνετε κορμάκι που δεν φαίνεται κάτω από τα ρούχα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Δεν είστε οι μόνοι με κινητό που έπεσε, ξεχάστηκε στο τραπέζι ή χάθηκε στον συνωστισμό.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Δεν είστε οι μόνοι που θέλετε περισσότερη σταθερότητα στα γόνατα στην προπόνηση.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Δεν είστε ο μόνος που το πουκάμισο και το μπλουζάκι δεν κάθονται καλά λόγω κοιλιάς.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Δεν είστε οι μόνοι που οι πατούσες τους καίνε μετά από μια μεγάλη βάρδια.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Δεν είστε η μόνη που ψάχνει μια λεία γραμμή κάτω από τα ρούχα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Δεν είστε ο μόνος που τα πόδια του ανυπομονούν για ξεκούραση μετά από μια ολόκληρη βάρδια με μπότες εργασίας.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Δεν είστε οι μόνοι που τα πόδια τους καίγονται μετά από μια ολόκληρη βάρδια όρθιοι.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>
 
           
 
@@ -377,7 +389,7 @@ if (  has_term( array( 'orto-majice', 'orto-majice', 'mplouzoakia', 't-shirts', 
 
 
           </h1>
-    <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Χιλιάδες άνδρες φορούν ήδη το NORIKS ShapeShorts – σορτς συμπίεσης με ψηλή μέση για πιο επίπεδη κοιλιά κάτω από τα ρούχα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Χιλιάδες πελάτες φορούν ήδη τα σαμπό NORIKS ShiftClog – ελαφριά, με μαλακή σόλα και φαρδύ μπροστινό μέρος.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Χιλιάδες γυναίκες φορούν ήδη το NORIKS Slim – εσώρουχο σμίλευσης που λειαίνει τη γραμμή και μένει στη θέση του.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Χιλιάδες εργάτες δουλεύουν ήδη με τις κάλτσες NORIKS Tradesman – μαλακό μαξιλάρωμα, ενισχυμένη φτέρνα και ταινία καμάρας.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Χιλιάδες μάστορες δουλεύουν ήδη με κάλτσες NORIKS SlabProof – ζωνικό μαξιλάρωμα εκεί που το βήμα χτυπά πιο δυνατά, ενισχυμένη φτέρνα και δάχτυλα και στεγνά πόδια όλη τη βάρδια.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Χιλιάδες άνθρωποι χρησιμοποιούν ήδη το NORIKS NeckRelax για λιγότερο πόνο και ένταση στον αυχένα – έλξη, δόνηση και θερμότητα σε μία συσκευή.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Χιλιάδες άνθρωποι φοράνε ήδη τον διορθωτή NORIKS για λιγότερο πόνο και πιο ίσια θέση του δακτύλου – στο σπίτι, μπροστά στην τηλεόραση ή στον ύπνο.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Χιλιάδες άνθρωποι φοράνε ήδη τη ζώνη NORIKS για λιγότερο πόνο και πιο σταθερή μέση – στη δουλειά, στο σήκωμα βάρους και στο πολύωρο κάθισμα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Χιλιάδες άντρες φοράνε ήδη τις κάλτσες συμπίεσης NORIKS για πιο ελαφριά και ξεκούραστα πόδια – στη δουλειά, στα ταξίδια και στην προπόνηση.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Χιλιάδες άντρες φοράνε ήδη τα μπόξερ NORIKS – άνεση που κρατάει όλη μέρα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Χιλιάδες γυναίκες χρησιμοποιούν ήδη τις λωρίδες κολλαγόνου σιλικόνης HERS για πιο λείο, πιο σφριγηλό και πιο νεανικό δέρμα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Χιλιάδες άνδρες φορούν ήδη τα απορροφητικά μποξεράκια NORIKS για στεγνή αίσθηση και αυτοπεποίθηση – χωρίς σερβιέτες και πάνες.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Χιλιάδες άνδρες φορούν ήδη το φανελάκι συμπίεσης NORIKS για επίπεδη κοιλιά, καλύτερη στάση και περισσότερη αυτοπεποίθηση.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Χιλιάδες πελάτες χρησιμοποιούν ήδη το ορθοπεδικό μαξιλάρι NORIKS ErgoSit για κάθισμα χωρίς πόνο σε κόκκυγα, μέση και γοφούς – στο αυτοκίνητο, στο γραφείο και στο σπίτι.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Χιλιάδες γονείς έχουν ήδη αντικαταστήσει το απλό μαξιλάρι με το NORIKS KidsNest – πιο ήσυχες νύχτες, αναπνοή από τη μύτη και ύπνος που πραγματικά ξεκουράζει.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Χιλιάδες άνθρωποι κρατούν ήδη το κρασί τους δροσερό με το NORIKS WineCooler – ράβδο από ανοξείδωτο ατσάλι με στόμιο σερβιρίσματος, χωρίς σαμπανιέρα με πάγο και χωρίς νερωμένο κρασί.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
+    <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Χιλιάδες γυναίκες φορούν ήδη το τοπ NORIKS Comfort – ενσωματωμένο σουτιέν χωρίς μπανέλα, φαρδιές απαλές τιράντες και χωρίς γραμμές σουτιέν.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Χιλιάδες μάστορες φορούν ήδη το NORIKS UtilityPants – ελαστικό προς 4 κατευθύνσεις, αδιάβροχο και με 10 τσέπες για ολόκληρη την εργάσιμη μέρα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Χιλιάδες πελάτες μαγειρεύουν ήδη με το τηγάνι NORIKS PureTitan – 100% καθαρό τιτάνιο χωρίς επίστρωση, σφυρήλατη επιφάνεια στην οποία δεν κολλάει το φαγητό.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Χιλιάδες πελάτισσες φορούν ήδη το NORIKS ShapeBody κάτω από τα καθημερινά τους ρούχα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Χιλιάδες πελάτες χρησιμοποιούν ήδη το NORIKS Leash – το κινητό μένει συνδεδεμένο μαζί σας, στην πόλη, στη συναυλία και στο νερό.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Χιλιάδες αθλητές προπονούνται ήδη με τις επιγονατίδες NORIKS KneeSleeve – στοχευμένη συμπίεση, αντιολισθητική σιλικόνη και πλέξη που αναπνέει.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Χιλιάδες άνδρες φορούν ήδη το NORIKS ShapeShorts – σορτς συμπίεσης με ψηλή μέση για πιο επίπεδη κοιλιά κάτω από τα ρούχα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Χιλιάδες πελάτες φορούν ήδη τα σαμπό NORIKS ShiftClog – ελαφριά, με μαλακή σόλα και φαρδύ μπροστινό μέρος.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Χιλιάδες γυναίκες φορούν ήδη το NORIKS Slim – εσώρουχο σμίλευσης που λειαίνει τη γραμμή και μένει στη θέση του.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Χιλιάδες εργάτες δουλεύουν ήδη με τις κάλτσες NORIKS Tradesman – μαλακό μαξιλάρωμα, ενισχυμένη φτέρνα και ταινία καμάρας.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Χιλιάδες μάστορες δουλεύουν ήδη με κάλτσες NORIKS SlabProof – ζωνικό μαξιλάρωμα εκεί που το βήμα χτυπά πιο δυνατά, ενισχυμένη φτέρνα και δάχτυλα και στεγνά πόδια όλη τη βάρδια.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Χιλιάδες άνθρωποι χρησιμοποιούν ήδη το NORIKS NeckRelax για λιγότερο πόνο και ένταση στον αυχένα – έλξη, δόνηση και θερμότητα σε μία συσκευή.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Χιλιάδες άνθρωποι φοράνε ήδη τον διορθωτή NORIKS για λιγότερο πόνο και πιο ίσια θέση του δακτύλου – στο σπίτι, μπροστά στην τηλεόραση ή στον ύπνο.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Χιλιάδες άνθρωποι φοράνε ήδη τη ζώνη NORIKS για λιγότερο πόνο και πιο σταθερή μέση – στη δουλειά, στο σήκωμα βάρους και στο πολύωρο κάθισμα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Χιλιάδες άντρες φοράνε ήδη τις κάλτσες συμπίεσης NORIKS για πιο ελαφριά και ξεκούραστα πόδια – στη δουλειά, στα ταξίδια και στην προπόνηση.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Χιλιάδες άντρες φοράνε ήδη τα μπόξερ NORIKS – άνεση που κρατάει όλη μέρα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Χιλιάδες γυναίκες χρησιμοποιούν ήδη τις λωρίδες κολλαγόνου σιλικόνης HERS για πιο λείο, πιο σφριγηλό και πιο νεανικό δέρμα.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Χιλιάδες άνδρες φορούν ήδη τα απορροφητικά μποξεράκια NORIKS για στεγνή αίσθηση και αυτοπεποίθηση – χωρίς σερβιέτες και πάνες.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Χιλιάδες άνδρες φορούν ήδη το φανελάκι συμπίεσης NORIKS για επίπεδη κοιλιά, καλύτερη στάση και περισσότερη αυτοπεποίθηση.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Χιλιάδες πελάτες χρησιμοποιούν ήδη το ορθοπεδικό μαξιλάρι NORIKS ErgoSit για κάθισμα χωρίς πόνο σε κόκκυγα, μέση και γοφούς – στο αυτοκίνητο, στο γραφείο και στο σπίτι.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Χιλιάδες γονείς έχουν ήδη αντικαταστήσει το απλό μαξιλάρι με το NORIKS KidsNest – πιο ήσυχες νύχτες, αναπνοή από τη μύτη και ύπνος που πραγματικά ξεκουράζει.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Χιλιάδες άνθρωποι κρατούν ήδη το κρασί τους δροσερό με το NORIKS WineCooler – ράβδο από ανοξείδωτο ατσάλι με στόμιο σερβιρίσματος, χωρίς σαμπανιέρα με πάγο και χωρίς νερωμένο κρασί.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
     </div>
   </section>
   </div>
@@ -484,6 +496,12 @@ if (  has_term( array( 'orto-majice', 'orto-majice', 'mplouzoakia', 't-shirts', 
   if ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ) { $rv_fallback_title = 'Κάλτσες εργασίας NORIKS Tradesman'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ) { $rv_fallback_title = 'NORIKS ShiftClog | Σαμπό εργασίας με μαλακή σόλα'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ) { $rv_fallback_title = 'NORIKS ShapeShorts | Ανδρικό σορτς συμπίεσης με ψηλή μέση'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('tank') ) { $rv_fallback_title = 'NORIKS Comfort | Τοπ με ενσωματωμένο σουτιέν'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ) { $rv_fallback_title = 'NORIKS UtilityPants | Ελαστικό αδιάβροχο παντελόνι εργασίας με 10 τσέπες'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ) { $rv_fallback_title = 'NORIKS PureTitan | Τηγάνι από 100% καθαρό τιτάνιο'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('gordura') ) { $rv_fallback_title = 'NORIKS ShapeBody | Κορμάκι διαμόρφωσης σιλουέτας'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('leash') ) { $rv_fallback_title = 'NORIKS Leash | Επεκτεινόμενο λουράκι ασφαλείας κινητού με ατσάλινο καλώδιο'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ) { $rv_fallback_title = 'NORIKS KneeSleeve | Επιγονατίδες συμπίεσης για γόνατα και πόδια (ζευγάρι)'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('slim') ) { $rv_fallback_title = 'NORIKS Slim σλιπ σμίλευσης'; }
 
   // Include review pools (own pool per orto product group)
@@ -511,6 +529,18 @@ if (  has_term( array( 'orto-majice', 'orto-majice', 'mplouzoakia', 't-shirts', 
     include get_stylesheet_directory() . '/auto_reviews/GR_shiftclog.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ) {
     include get_stylesheet_directory() . '/auto_reviews/GR_shapeshorts.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('tank') ) {
+    include get_stylesheet_directory() . '/auto_reviews/GR_tank.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ) {
+    include get_stylesheet_directory() . '/auto_reviews/GR_utilitypants.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ) {
+    include get_stylesheet_directory() . '/auto_reviews/GR_puretitan.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ) {
+    include get_stylesheet_directory() . '/auto_reviews/GR_gordura.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ) {
+    include get_stylesheet_directory() . '/auto_reviews/GR_leash.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ) {
+    include get_stylesheet_directory() . '/auto_reviews/GR_kneesleeve.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ) {
   include get_stylesheet_directory() . '/auto_reviews/GR_slim.php';
   } else
@@ -946,6 +976,12 @@ function assign_unique_avatars_first_n(array $reviews, array $avatar_pool, strin
         noriks_is_type('tradesman') ||
         noriks_is_type('shiftclog') ||
         noriks_is_type('shapeshorts') ||
+        noriks_is_type('tank') ||
+        noriks_is_type('utilitypants') ||
+        noriks_is_type('puretitan') ||
+        noriks_is_type('gordura') ||
+        noriks_is_type('leash') ||
+        noriks_is_type('kneesleeve') ||
         noriks_is_type('slim')
   );
   // fotografije osoba: samo na odjeci (majice, bokserice, kompleti), ne na ortopedskim pomagalima
@@ -961,7 +997,7 @@ function assign_unique_avatars_first_n(array $reviews, array $avatar_pool, strin
     // Izdelki z lastnim imenom v karticah mnenj ne smejo dobiti nakljucnega izdelka iz kataloga.
   $rv_own_name = ( function_exists('noriks_is_type') && (
       noriks_is_type('cloud') || noriks_is_type('cloath') || noriks_is_type('hyd') || noriks_is_type('snug')
-   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('shapeshorts') || noriks_is_type('slim')
+   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('shapeshorts') || noriks_is_type('tank') || noriks_is_type('utilitypants') || noriks_is_type('puretitan') || noriks_is_type('gordura') || noriks_is_type('leash') || noriks_is_type('kneesleeve') || noriks_is_type('slim')
    || noriks_is_type('controlpro') || noriks_is_type('kidsnest') || noriks_is_type('ortopedski-jastuk')
    || noriks_is_type('bunion') || noriks_is_type('fisiorest') || noriks_is_type('ortopas')
    || noriks_is_type('norikshers') || noriks_is_type('kompresijske-nogavice') ) );
@@ -1769,6 +1805,126 @@ $slim_faq = array(
     'answer'    => 'Ναι, έχετε <strong>30 ημέρες</strong> για επιστροφή χρημάτων ή αλλαγή μεγέθους. Αρκεί ένα e-mail, χωρίς φόρμες.'),
 );
 
+$is_p6_tank = ( function_exists('noriks_is_type') && noriks_is_type('tank') );
+$p6_tank_faq = array(
+  array('questioon' => 'Ποια είναι τα πλεονεκτήματα ενός τοπ με ενσωματωμένο σουτιέν;',
+    'answer'    => 'Το τοπ έχει ενσωματωμένο σουτιέν, οπότε δεν χρειάζεστε πια σουτιέν με μπανέλα. Είναι απαλό, αναπνέει και λειαίνει την πλάτη χωρίς ορατές γραμμές σουτιέν – τόσο άνετο που ξεχνάτε ότι το φοράτε.'),
+  array('questioon' => 'Θα με στηρίζει πραγματικά το ενσωματωμένο σουτιέν;',
+    'answer'    => 'Ναι. Το ενσωματωμένο σουτιέν είναι φτιαγμένο για πραγματική στήριξη όλη μέρα – δεν είναι απλώς ένα λεπτό λάστιχο. Μένει στη θέση του, ανασηκώνει και κρατά χωρίς να τρυπάει και να κόβει.'),
+  array('questioon' => 'Ποιο μέγεθος χρειάζομαι;',
+    'answer'    => 'Επιλέξτε μέγεθος με βάση την περιφέρεια στήθους: S 84 – 89 cm, M 89 – 97 cm, L 97 – 104 cm, XL 104 – 112 cm, 2XL 112 – 119 cm, 3XL 119 – 127 cm. Αν είστε ανάμεσα σε δύο μεγέθη, για πιο χαλαρή εφαρμογή πάρτε το μεγαλύτερο και για πιο σφιχτή στήριξη το μικρότερο.'),
+  array('questioon' => 'Οι ενισχύσεις είναι ραμμένες ή μετακινούνται;',
+    'answer'    => 'Οι ενισχύσεις είναι ραμμένες και δεν γλιστράνε – ούτε κατά τη διάρκεια της ημέρας ούτε μετά το πλύσιμο.'),
+  array('questioon' => 'Πώς πλένεται;',
+    'answer'    => 'Πλύνετέ το στο πλυντήριο με κρύο νερό, σε πρόγραμμα για ευαίσθητα, και στεγνώστε το απλωμένο σε επίπεδη επιφάνεια ή κρεμασμένο. Αποφύγετε το στεγνωτήριο, ώστε το ύφασμα και το ενσωματωμένο σουτιέν να διαρκέσουν περισσότερο.'),
+  array('questioon' => 'Ποια χρώματα υπάρχουν;',
+    'answer'    => 'Μπεζ, μαύρο και λευκό, σε μεγέθη από S έως 3XL.'),
+  array('questioon' => 'Κι αν δεν μου κάνει;',
+    'answer'    => 'Έχετε 30 ημέρες για επιστροφή χρημάτων ή αλλαγή μεγέθους. Η αποστολή είναι δωρεάν για παραγγελίες άνω των 70 € και πληρώνετε με αντικαταβολή – μόνο όταν φτάσει το δέμα.'),
+);
+
+$is_p6_utilitypants = ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') );
+$p6_utilitypants_faq = array(
+  array('questioon' => 'Ποιο μέγεθος να παραγγείλω;',
+    'answer'    => 'Η γραμμή είναι <strong>κανονική έως στενή</strong>. Αν είστε ανάμεσα σε δύο μεγέθη, <strong>συνιστούμε να παραγγείλετε το μεγαλύτερο</strong>. Πριν από την αγορά δείτε τον πίνακα μεγεθών: μεγέθη από S (μέση 78–82 cm) έως 3XL (μέση 102–107 cm).'),
+  array('questioon' => 'Είναι το παντελόνι πραγματικά αδιάβροχο;',
+    'answer'    => 'Ναι. Το ενισχυμένο <strong>softshell</strong> δεν απορροφά νερό όπως τα παραδοσιακά παντελόνια εργασίας από καραβόπανο ή τζιν — το νερό απλώς κυλάει πάνω στο ύφασμα, οπότε μένετε <strong>στεγνοί και άνετοι όλη μέρα</strong>, και στη βροχή και όταν γονατίζετε σε βρεγμένο έδαφος.'),
+  array('questioon' => 'Πόσες τσέπες έχει;',
+    'answer'    => '<strong>10 λειτουργικές τσέπες:</strong> 2 βαθιές πάνω μπροστινές, 2 ασφαλείς πλαϊνές στους μηρούς με φερμουάρ, 2 τσέπες με βέλκρο για το μέτρο, 2 πίσω και 2 τσέπες για κατσαβίδι ή ψαλίδι. Επιπλέον έχει και <strong>γάντζο εργαλείων</strong> στη θηλιά της ζώνης.'),
+  array('questioon' => 'Είναι άνετο για ολόκληρη την εργάσιμη μέρα;',
+    'answer'    => 'Είναι. Το ύφασμα <strong>τεντώνει προς 4 κατευθύνσεις</strong> και κινείται μαζί σας, ενώ η διαπνέουσα στρώση που απομακρύνει την υγρασία δεν αφήνει τον ιδρώτα να συγκρατείται — ακόμα και σε 12ωρες εργάσιμες μέρες. Είναι ελαφρύ, και άνετο και στα γόνατα.'),
+  array('questioon' => 'Είναι αρκετά ανθεκτικό για το εργοτάξιο;',
+    'answer'    => 'Ναι. Είναι σχεδιασμένο ειδικά για μάστορες και για όσους εργάζονται σε εξωτερικούς χώρους: έχει <strong>ενισχυμένα σημεία καταπόνησης</strong>, <strong>διπλά γόνατα</strong> και <strong>ύφασμα rip-stop ανθεκτικό στο σκίσιμο</strong>. Η εξωτερική στρώση Power-shell είναι εύκαμπτη και γερή και αποτρέπει τα ορατά σημάδια φθοράς.'),
+  array('questioon' => 'Μπορώ να το φοράω όλο τον χρόνο;',
+    'answer'    => 'Μπορείτε. Το NORIKS UtilityPants είναι φτιαγμένο <strong>και για τις 4 εποχές</strong>: τα κρύα πρωινά σας κρατά ζεστούς, και κατά τη διάρκεια της ημέρας δεν ζεσταίνει υπερβολικά χάρη στη διαπνέουσα στρώση που απομακρύνει την υγρασία.'),
+  array('questioon' => 'Σε ποια χρώματα και μήκη διατίθεται;',
+    'answer'    => 'Διατίθεται σε <strong>2 χρώματα: γκρι και μαύρο</strong>. Κυκλοφορεί σε ένα μήκος· το εσωτερικό μήκος ποδιού αυξάνεται με το μέγεθος — από 76,2 cm (S) έως 80,2 cm (3XL).'),
+  array('questioon' => 'Μέχρι πότε μπορώ να επιστρέψω το προϊόν;',
+    'answer'    => 'Έχετε <strong>δικαίωμα επιστροφής εντός 30 ημερών</strong> από την παραλαβή της παραγγελίας, εφόσον το προϊόν είναι στην αρχική του συσκευασία και σε κατάσταση καινούργιου. Χρειάζεστε άλλο μέγεθος; Επικοινωνήστε μαζί μας και θα σας βοηθήσουμε με την αλλαγή.'),
+  array('questioon' => 'Πόσο κοστίζει η αποστολή;',
+    'answer'    => '<strong>Δωρεάν αποστολή για παραγγελίες άνω των 70 €.</strong> Η πληρωμή γίνεται και με αντικαταβολή.'),
+);
+
+$is_p6_puretitan = ( function_exists('noriks_is_type') && noriks_is_type('puretitan') );
+$p6_puretitan_faq = array(
+  array('questioon' => 'Κολλάει το φαγητό στο τηγάνι;',
+    'answer'    => 'Όχι, και αυτή ακριβώς είναι η διαφορά του καθαρού τιτανίου. Σε αντίθεση με το κοινό ανοξείδωτο τηγάνι, δεν χρειάζεστε ιδιαίτερα κόλπα ούτε πολύωρη προθέρμανση – μαγειρεύετε κανονικά. Η σφυρήλατη επιφάνεια από καθαρό τιτάνιο από τη φύση της δεν προσκολλάται εύκολα στο φαγητό, χωρίς καμία χημική επίστρωση.'),
+  array('questioon' => 'Γιατί τιτάνιο και όχι ένα κλασικό τηγάνι με επίστρωση;',
+    'answer'    => 'Η επίστρωση του κλασικού τηγανιού φθείρεται και ξεφλουδίζει με τον καιρό, οπότε πρέπει να αλλάζετε τηγάνι κάθε λίγα χρόνια. Το τηγάνι από καθαρό τιτάνιο δεν έχει επίστρωση – ούτε PFAS, ούτε PTFE, ούτε PFOA – άρα δεν υπάρχει τίποτα να φθαρεί ή να ξεφλουδίσει.'),
+  array('questioon' => 'Είναι κατάλληλο για την εστία μου;',
+    'answer'    => 'Ναι – για όλες τις εστίες: επαγωγική, αερίου, ηλεκτρική και κεραμική. Ο πάτος είναι από φερριτικό ανοξείδωτο ατσάλι, οπότε λειτουργεί και στην επαγωγή, ενώ το τηγάνι μπαίνει και στον φούρνο έως 260 °C.'),
+  array('questioon' => 'Μπορώ να χρησιμοποιώ μεταλλικά σκεύη;',
+    'answer'    => 'Ναι. Μπορείτε να χρησιμοποιείτε μεταλλικές σπάτουλες, σύρματα και λαβίδες – το τηγάνι δεν έχει επίστρωση που να γρατζουνιστεί ή να ξεφλουδίσει.'),
+  array('questioon' => 'Πώς καθαρίζεται;',
+    'answer'    => 'Αρκούν ζεστό νερό, λίγο υγρό πιάτων και ένα πέρασμα με το σφουγγάρι. Αφού τίποτα δεν κολλάει και δεν καίγεται, το καθάρισμα διαρκεί λίγα δευτερόλεπτα. Το τηγάνι είναι κατάλληλο και για πλυντήριο πιάτων.'),
+  array('questioon' => 'Ποιο μέγεθος να επιλέξω;',
+    'answer'    => '26 cm – για 1–2 άτομα (3 αυγά), αυγά, λαχανικά και ψάρι. 28 cm – η πιο ευέλικτη επιλογή για 2–3 άτομα (5 αυγά). 30 cm – για οικογένεια και μεγαλύτερα γεύματα (8 αυγά), μπριζόλες και ολόκληρα πιάτα.'),
+  array('questioon' => 'Ζεσταίνεται η λαβή;',
+    'answer'    => 'Όχι. Η λαβή είναι φτιαγμένη έτσι ώστε να μην υπερθερμαίνεται ούτε μετά από πολύωρο μαγείρεμα. Επίσης, η λαβή αφαιρείται – τότε τα τηγάνια μπαίνουν τέλεια το ένα μέσα στο άλλο.'),
+  array('questioon' => 'Μπορώ να το επιστρέψω;',
+    'answer'    => 'Ναι. Έχετε 30 ημέρες για επιστροφή χρημάτων. Η αποστολή είναι δωρεάν για παραγγελίες άνω των 70 € και πληρώνετε με αντικαταβολή όταν φτάσει το δέμα.'),
+);
+
+$is_p6_gordura = ( function_exists('noriks_is_type') && noriks_is_type('gordura') );
+$p6_gordura_faq = array(
+  array('questioon' => 'Τι είναι το NORIKS ShapeBody;',
+    'answer'    => 'Το NORIKS ShapeBody είναι ένα ολόσωμο κορμάκι διαμόρφωσης σιλουέτας, από τις τιράντες ως τα κοντά μπατζάκια. Φοριέται ως πρώτη στρώση, απευθείας στο δέρμα, κάτω από φόρεμα, φούστα ή παντελόνι.'),
+  array('questioon' => 'Μπορώ να φοράω το δικό μου σουτιέν με το κορμάκι;',
+    'answer'    => 'Ναι. Το πάνω μέρος είναι ανοιχτό και τελειώνει ακριβώς κάτω από το στήθος, οπότε φοράτε το σουτιέν που ήδη έχετε — κλασικό, στράπλες ή αθλητικό. Μπορείτε να το φορέσετε πριν ή μετά το κορμάκι.'),
+  array('questioon' => 'Πώς φοριέται και πώς κουμπώνει το κορμάκι;',
+    'answer'    => 'Μπροστά έχει μια πατιλέτα με σειρά από κόπιτσες, από τη γραμμή κάτω από το στήθος ως το κάτω μέρος της κοιλιάς. Ξεκουμπώστε τις κόπιτσες, βάλτε τα πόδια στα μπατζάκια, ανεβάστε το κορμάκι πάνω από τους γοφούς, περάστε τις τιράντες στους ώμους και κουμπώστε τις κόπιτσες από κάτω προς τα πάνω. Έτσι το φοράτε και το βγάζετε μόνη σας, χωρίς βοήθεια.'),
+  array('questioon' => 'Πώς είναι οι τιράντες και τα μπατζάκια;',
+    'answer'    => 'Οι τιράντες είναι φαρδιές και από το ίδιο ύφασμα με το κορμάκι, οπότε δεν κόβουν τους ώμους όπως τα λεπτά κορδόνια. Τα κοντά μπατζάκια φτάνουν ως τη μέση του μηρού και έχουν δαντελένιο τελείωμα στο χρώμα του κορμακιού.'),
+  array('questioon' => 'Φαίνεται το κορμάκι κάτω από τα ρούχα;',
+    'answer'    => 'Το κορμάκι έχει λεία γραμμή, το πάνω τελείωμα είναι ίσιο και περνά κάτω από το στήθος, ενώ τα μπατζάκια τελειώνουν σε δαντέλα αντί για χοντρό στρίφωμα. Για ανοιχτόχρωμα ρούχα επιλέξτε μπεζ και για σκούρα μαύρο.'),
+  array('questioon' => 'Σε ποια χρώματα διατίθεται;',
+    'answer'    => 'Το NORIKS ShapeBody διατίθεται σε δύο χρώματα: <strong>μπεζ</strong> και <strong>μαύρο</strong>. Και τα δύο έχουν την ίδια γραμμή, τις ίδιες κόπιτσες μπροστά και το ίδιο δαντελένιο τελείωμα στα μπατζάκια.'),
+  array('questioon' => 'Ποια μεγέθη υπάρχουν;',
+    'answer'    => 'Διατίθεται σε έξι μεγέθη: <strong>S, M, L, XL, 2XL και 3XL</strong>. Το κορμάκι είναι κομμένο ώστε να εφαρμόζει στο σώμα, και τις κόπιτσες μπροστά πρέπει να μπορείτε να τις κλείνετε χωρίς ζόρι. Αν είστε ανάμεσα σε δύο μεγέθη, επικοινωνήστε μαζί μας πριν την παραγγελία.'),
+  array('questioon' => 'Κι αν δεν μου κάνει το μέγεθος;',
+    'answer'    => 'Έχετε <strong>30 ημέρες για επιστροφή</strong>. Η αποστολή είναι δωρεάν άνω των 70 € και πληρώνετε με αντικαταβολή — μόνο όταν φτάσει το δέμα σας.'),
+);
+
+$is_p6_leash = ( function_exists('noriks_is_type') && noriks_is_type('leash') );
+$p6_leash_faq = array(
+  array('questioon' => 'Μπορεί ένας κλέφτης απλώς να κόψει το καλώδιο;',
+    'answer'    => 'Το καλώδιο έχει ατσάλινο πυρήνα, όχι ύφασμα ή πλαστικό. Μια γρήγορη κίνηση ή ένα κόψιμο δεν φέρνει αποτέλεσμα – οι κλέφτες συνήθως τα παρατάνε μόλις νιώσουν αντίσταση.'),
+  array('questioon' => 'Μπορώ ακόμα να φορτίζω το κινητό;',
+    'answer'    => 'Η ασύρματη φόρτιση και η φόρτιση MagSafe λειτουργούν με την πλακέτα τοποθετημένη. Για φόρτιση με καλώδιο βγάζετε την πλακέτα σε λίγα δευτερόλεπτα – χωρίς κόλλα και χωρίς σημάδια.'),
+  array('questioon' => 'Ταιριάζει στο κινητό και στη θήκη μου;',
+    'answer'    => 'Ναι. Η λεπτή πλακέτα χωράει ανάμεσα σε οποιοδήποτε κινητό και θήκη, iPhone ή Android, ακόμα και με χοντρές προστατευτικές θήκες. Αν η θήκη σας κουμπώνει στο κινητό, το λουράκι λειτουργεί.'),
+  array('questioon' => 'Μπορεί το καραμπίνερ να ανοίξει κατά λάθος;',
+    'answer'    => 'Όχι. Το καραμπίνερ κλείνει με βίδωμα, οπότε δεν μπορεί να ανοίξει στον συνωστισμό, στην πίστα ή σε συναυλία. Ανοίγει μόνο όταν το ξεβιδώσετε.'),
+  array('questioon' => 'Πόσο μακρύ είναι το καλώδιο;',
+    'answer'    => 'Το ατσάλινο καλώδιο τεντώνει έως 60 cm, περίπου το πλήρες μήκος του χεριού, και μαζεύεται μόνο του.'),
+  array('questioon' => 'Μπορώ να βγάλω το κινητό όποτε θέλω;',
+    'answer'    => 'Ναι. Ξεκουμπώνετε με μία κίνηση το γαντζάκι από την πλακέτα, και όταν βγαίνετε έξω το κουμπώνετε ξανά.'),
+  array('questioon' => 'Πόσο διαρκεί η παράδοση;',
+    'answer'    => 'Στέλνουμε γρήγορα τις παραγγελίες και η αποστολή είναι δωρεάν για παραγγελίες άνω των 70 €. Πληρώνετε με αντικαταβολή, όταν φτάσει το δέμα.'),
+  array('questioon' => 'Κι αν δεν μου ταιριάζει;',
+    'answer'    => 'Έχετε 30 ημέρες για επιστροφή χρημάτων – χωρίς ταλαιπωρία και χωρίς ερωτήσεις.'),
+);
+
+$is_p6_kneesleeve = ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') );
+$p6_kneesleeve_faq = array(
+  array('questioon' => 'Σε τι χρησιμεύουν οι επιγονατίδες συμπίεσης;',
+    'answer'    => 'Οι επιγονατίδες είναι φτιαγμένες για να κινείστε με μεγαλύτερη αυτοπεποίθηση. Προσφέρουν επιπλέον στήριξη στην άρθρωση κατά την άθληση ή μετά από έντονη προσπάθεια, ακολουθούν τις κινήσεις σας και δίνουν αίσθηση μεγαλύτερης σταθερότητας και άνεσης.'),
+  array('questioon' => 'Πώς χρησιμοποιούνται;',
+    'answer'    => 'Φορέστε τες ως συμπλήρωμα στην άθληση – για επιπλέον στήριξη στην προπόνηση ή σε πιο παρατεταμένη προσπάθεια. Δεν χρειάζεται να τις φοράτε συνέχεια: βάλτε τες όταν θέλετε περισσότερη στήριξη και άνεση.'),
+  array('questioon' => 'Οι μετρήσεις μου είναι ανάμεσα σε δύο μεγέθη. Ποιο να επιλέξω;',
+    'answer'    => 'Συνιστούμε το μικρότερο μέγεθος – έτσι οι επιγονατίδες θα εφαρμόζουν καλύτερα. Επιλέξτε μέγεθος με βάση την περιφέρεια του μηρού στο πιο φαρδύ σημείο (S 35–45 cm, M 46–50 cm, L 51–57 cm, XL 58–63 cm, 2XL 64–69 cm, 3XL 70–75 cm).'),
+  array('questioon' => 'Μπορώ να τις φοράω κάτω από παντελόνι ή τζιν;',
+    'answer'    => 'Ναι, κάτω από πιο φαρδιά, άνετα παντελόνια ή τζιν. Κάθε επιγονατίδα έχει πάχος μόλις 2 mm.'),
+  array('questioon' => 'Τι περιέχει η συσκευασία;',
+    'answer'    => 'Ένα ζευγάρι επιγονατίδες – για το αριστερό και το δεξί πόδι. Για ομοιόμορφη στήριξη συνιστούμε να φοριούνται σε ζευγάρι.'),
+  array('questioon' => 'Πώς τις φροντίζω;',
+    'answer'    => 'Συνιστούμε πλύσιμο στο χέρι με κρύο νερό, αλλά μπορείτε να τις πλένετε και στο πλυντήριο. Στεγνώστε τες απλωμένες σε επίπεδη επιφάνεια, στον αέρα, για να διατηρήσουν την ελαστικότητά τους. Μην τις σιδερώνετε, μη χρησιμοποιείτε λευκαντικό, μην κάνετε στεγνό καθάρισμα.'),
+  array('questioon' => 'Ποια χρώματα υπάρχουν;',
+    'answer'    => 'Μαύρο σε μεγέθη από S έως 3XL και λευκό από S έως XL.'),
+  array('questioon' => 'Μπορώ να τις επιστρέψω;',
+    'answer'    => 'Ναι. Έχετε 30 ημέρες για επιστροφή χρημάτων. Η αποστολή είναι δωρεάν για παραγγελίες άνω των 70 € και πληρώνετε με αντικαταβολή όταν φτάσει το δέμα.'),
+);
+
 $is_shapeshorts = ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') );
 $shapeshorts_faq = array(
   array('questioon' => 'Σε τι διαφέρει από τα συνηθισμένα εσώρουχα σμίλευσης;',
@@ -2014,7 +2170,7 @@ $mamabelt_faq = array(
     'answer'    => 'Έχετε 30 ημέρες για επιστροφή χρημάτων. Η αποστολή είναι δωρεάν για παραγγελίες άνω των 70 € και πληρώνετε με αντικαταβολή όταν φτάσει το δέμα.'),
 );
 
-$faq_pick = function( $title, $list ) use ( $is_shapeshorts, $shapeshorts_faq, $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_ortopas_faq, $ortopas_faq, $is_bunion_faq, $bunion_faq, $is_fisiorest_faq, $fisiorest_faq, $is_norikshers_faq, $norikshers_faq, $is_leakboxers_faq, $leakboxers_faq, $is_kompmajice_faq, $kompmajice_faq, $is_jastuk_faq, $jastuk_faq, $is_kidsnest_faq, $kidsnest_faq, $is_kneefix_faq, $kneefix_faq ) {
+$faq_pick = function( $title, $list ) use ( $is_p6_tank, $p6_tank_faq, $is_p6_utilitypants, $p6_utilitypants_faq, $is_p6_puretitan, $p6_puretitan_faq, $is_p6_gordura, $p6_gordura_faq, $is_p6_leash, $p6_leash_faq, $is_p6_kneesleeve, $p6_kneesleeve_faq, $is_shapeshorts, $shapeshorts_faq, $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_ortopas_faq, $ortopas_faq, $is_bunion_faq, $bunion_faq, $is_fisiorest_faq, $fisiorest_faq, $is_norikshers_faq, $norikshers_faq, $is_leakboxers_faq, $leakboxers_faq, $is_kompmajice_faq, $kompmajice_faq, $is_jastuk_faq, $jastuk_faq, $is_kidsnest_faq, $kidsnest_faq, $is_kneefix_faq, $kneefix_faq ) {
   $t = (string) $title;
   // GR product-info FAQ container title token ("προϊόν" = product).
   $is_info = function_exists('mb_stripos')
@@ -2022,6 +2178,12 @@ $faq_pick = function( $title, $list ) use ( $is_shapeshorts, $shapeshorts_faq, $
     : ( stripos( $t, 'προϊόν' ) !== false );
   if ( $is_snug && $is_info ) { return $snug_faq; }
   if ( $is_kompwom && $is_info ) { return $kompwom_faq; }
+  if ( $is_p6_tank && $is_info ) { return $p6_tank_faq; }
+  if ( $is_p6_utilitypants && $is_info ) { return $p6_utilitypants_faq; }
+  if ( $is_p6_puretitan && $is_info ) { return $p6_puretitan_faq; }
+  if ( $is_p6_gordura && $is_info ) { return $p6_gordura_faq; }
+  if ( $is_p6_leash && $is_info ) { return $p6_leash_faq; }
+  if ( $is_p6_kneesleeve && $is_info ) { return $p6_kneesleeve_faq; }
   if ( $is_shapeshorts && $is_info ) { return $shapeshorts_faq; }
   if ( $is_shiftclog && $is_info ) { return $shiftclog_faq; }
   if ( $is_tradesman && $is_info ) { return $tradesman_faq; }
