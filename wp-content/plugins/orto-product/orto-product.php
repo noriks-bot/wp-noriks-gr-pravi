@@ -2377,7 +2377,7 @@ function gck_render_bundle_selector() {
                     <?php endfor; ?>
                     <?php // NORIKS ShapeShorts (Dejan 30.11.2026): pod izbirnikom velikosti napis, kaj pomenijo cm (obseg boka).
                     if ( $gck_pass['group'] === null && has_term( 'orto-shapeshorts', 'product_cat', $product_id ) ) : ?>
-                        <div class="gck-obseg-hint" style="font-size: 13px; line-height: 1.3; color: #555; margin: 6px 0 2px;"><strong>Οι αριθμοί δίπλα στο μέγεθος = περιφέρεια γοφών σε cm.</strong> Μετρήστε τους γοφούς στο πιο φαρδύ σημείο και επιλέξτε το μέγεθος που καλύπτει τη μέτρησή σας. Π.χ. 80 cm → M-L.</div>
+                        <div class="gck-obseg-hint" style="font-size: 13px; line-height: 1.3; color: #555; margin: 6px 0 2px;"><strong>Οι αριθμοί δίπλα στο μέγεθος = περιφέρεια μέσης σε cm.</strong> Μετρήστε τη μέση στο ύψος του αφαλού και επιλέξτε το μέγεθος που καλύπτει τη μέτρησή σας. Π.χ. 80 cm → M.</div>
                     <?php endif; ?>
                     <?php endforeach; ?>
                     <?php endif; /* $gck_shgifts vs SHBOX/normal render */ ?>

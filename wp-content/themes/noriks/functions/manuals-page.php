@@ -167,7 +167,7 @@ function noriks_manuals_list() {
         ),
         array(
             'file'  => 'noriks-shapeshorts.pdf',
-            'sku'   => 'NORIKS-SHORTS-2',
+            'sku'   => array( 'NORIKS-SHAPE', 'NORIKS-SHORTS-2' ),
             'title' => 'NORIKS ShapeShorts — ανδρικό σορτς συμπίεσης με ψηλή μέση',
             'sub'   => 'Στοχευμένη συμπίεση σε μέση και κοιλιά, ψηλή μέση με ενισχύσεις, ύφασμα χωρίς ραφές.',
         ),

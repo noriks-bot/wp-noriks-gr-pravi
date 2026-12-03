@@ -24,12 +24,12 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Συμπίεση εκεί που χρειάζεται</h2>
 <p>Η ψηλή ελαστική μέση με ενισχύσεις κρατά κοιλιά και μέση, ενώ το κόψιμο <strong>ανασηκώνει τους γλουτούς και στηρίζει τους μηρούς</strong>. Τα ρούχα πέφτουν πιο ίσια και δείχνετε πιο περιποιημένος – χωρίς ενοχλητικό σφίξιμο.</p>
-<p>✔ Πιο επίπεδη κοιλιά, πιο σφιχτή μέση<br>✔ Άνοιγμα μπροστά<br>✔ Μαύρο και λευκό, 5 μεγέθη</p>
-<p class="fis-exp-author"><strong>Δείτε το από κοντά</strong><br>Κόψιμο, μέση και χρώματα.</p></div>
+<p>✔ Πιο επίπεδη κοιλιά, πιο σφιχτή μέση<br>✔ Άνοιγμα μπροστά<br>✔ Μαύρο χρώμα, 7 μεγέθη: S–4XL</p>
+<p class="fis-exp-author"><strong>Δείτε το από κοντά</strong><br>Κόψιμο, μέση και ύφασμα.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Ψηλή μέση</div><div class="fis-exp-role">Ενισχύσεις, δεν τυλίγεται</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Ελαστικό ύφασμα</div><div class="fis-exp-role">Ακολουθεί κάθε κίνηση</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Μαύρο και λευκό</div><div class="fis-exp-role">Για σκούρα και ανοιχτά ρούχα</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-hero.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Μαύρο χρώμα</div><div class="fis-exp-role">Δεν φαίνεται κάτω από τα ρούχα</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Με κάθε ρούχο</p><h2 class="fis-h2 fis-center">Κάτω από πόλο, στο γραφείο και με κοστούμι</h2><div class="fis-thermo-grid">
@@ -45,9 +45,9 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 <div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nss . 'ikona-4.svg' ); ?>"><div class="fis-upg-title">Άνοιγμα μπροστά</div><p class="fis-upg-text">Πρακτικό όλη μέρα.</p></div>
 </div></div></section>
 
-<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Εύκολη φροντίδα</h2><p>Πλύνετε στο πλυντήριο με κρύο νερό, χωρίς χλωρίνη και μαλακτικό. Στεγνώστε στον αέρα – το ύφασμα κρατά περισσότερο τη συμπίεση.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-dry.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
+<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Εύκολη φροντίδα</h2><p>Πλύνετε στο πλυντήριο με κρύο νερό, χωρίς χλωρίνη και μαλακτικό. Στεγνώστε στον αέρα – το ύφασμα κρατά περισσότερο τη συμπίεση.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nss . 'noriks-shapeshorts-3-kosi.jpg' ); ?>" alt="NORIKS ShapeShorts" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">ΣΥΜΦΕΡΕΙ</p><h2 class="fis-h2">Δύο μαύρα και ένα λευκό</h2><p>Ένα σορτς κοστίζει <span data-price="1">29,99 €</span>. Το πακέτο των 3 τεμαχίων κοστίζει <span data-price="3">62,97 €</span>, δηλαδή μόνο <span data-price="3-unit">20,99 €</span> το τεμάχιο. Με 30 ημέρες για επιστροφή χρημάτων ή αλλαγή μεγέθους.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div><div class="fis-row2-copy"><p class="fis-eyebrow">ΣΥΜΦΕΡΕΙ</p><h2 class="fis-h2">Τρία τεμάχια σε χαμηλότερη τιμή</h2><p>Ένα σορτς κοστίζει <span data-price="1">29,99 €</span>. Το πακέτο των 3 τεμαχίων κοστίζει <span data-price="3">62,97 €</span>, δηλαδή μόνο <span data-price="3-unit">20,99 €</span> το τεμάχιο. Με 30 ημέρες για επιστροφή χρημάτων ή αλλαγή μεγέθους.</p></div></div></section>
 
 <style>
 /* 2) Video hero */
