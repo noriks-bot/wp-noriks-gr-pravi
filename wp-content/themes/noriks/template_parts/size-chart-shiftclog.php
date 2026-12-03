@@ -7,7 +7,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 $noriks_st = array(
     'uvod'    => 'Επιλέξτε μέγεθος με βάση το <strong>νούμερο παπουτσιού σας (EU)</strong>. Τα σαμπό είναι unisex.',
-    'glava'   => array( 'Μέγεθος', 'Νούμερο παπουτσιού (EU)' ),
+    'glava'   => array( 'Νούμερο παπουτσιού (EU)' ),
     'vrstice' => function_exists( 'noriks_shiftclog_sizes' ) ? noriks_shiftclog_sizes() : array(),
     'opomba'  => 'Ανάμεσα σε δύο μεγέθη; Πάρτε το μεγαλύτερο.',
 );

@@ -824,7 +824,6 @@ $is_mixed_bundle = has_term( array( 'set','orto-starter','orto-majica-bokserica'
             <table style="width:100%;border-collapse:collapse;font-size:14px;">
               <thead>
                 <tr style="background:#a9683f;color:#fff;">
-                  <th style="padding:9px 8px;text-align:left;">Μέγεθος</th>
                   <th style="padding:9px 8px;text-align:left;">Νούμερο παπουτσιού (EU)</th>
                 </tr>
               </thead>

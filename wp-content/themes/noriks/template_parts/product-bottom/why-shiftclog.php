@@ -23,7 +23,7 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Φτιαγμένα για όλη μέρα στα πόδια</h2>
 <p>Σε αντίθεση με τα σκληρά παπούτσια με σκληρή σόλα, τα NORIKS ShiftClog <strong>ακολουθούν τη φυσική κίνηση του ποδιού</strong>. Η χοντρή μαλακή σόλα απορροφά το βήμα, η φαρδιά μύτη δίνει χώρο στα δάχτυλα και η σόλα σας κρατά ασφαλείς.</p>
-<p>✔ Μαλακή σόλα και απορρόφηση στη φτέρνα<br>✔ Απλώς βάζετε το πόδι – χωρίς κορδόνια<br>✔ Μαύρο και μπεζ, νούμερα 36–47</p>
+<p>✔ Μαλακή σόλα και απορρόφηση στη φτέρνα<br>✔ Απλώς βάζετε το πόδι – χωρίς κορδόνια<br>✔ Μαύρο και μπεζ, νούμερα 36–46</p>
 <p class="fis-exp-author"><strong>Δείτε τα από κοντά</strong><br>Σόλα, ευκαμψία και χρώματα.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Μαλακή σόλα</div><div class="fis-exp-role">Απορρόφηση στη φτέρνα</div></div></div>
