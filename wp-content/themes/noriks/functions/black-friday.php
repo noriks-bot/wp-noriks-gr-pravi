@@ -12,6 +12,7 @@
  *   /cyber-monday-basics/  Cyber Monday: majice in bokserice              (vijola)
  *   /black-friday-combo/   3x KOMPSFIT (po barvah) + 3 enojne majice, ena cena za kos (limeta)
  *   /cyber-monday-combo/   isto za Cyber Monday                          (cian)
+ *   /christmas…/ in /xmas…/  bozicne kopije vseh BF in CM strani (3. 12. 2026), glej noriks_bf_bozic()
  *
  * Po vzoru fitocanin.com/pages/black-friday-2026: temen hero, tekoci trak, kartice
  * z redno ceno, BF popustom in koncno ceno. Cen NE spreminjamo — stran prikaze
@@ -28,7 +29,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 const NORIKS_BF_NAJVEC = 30;   // najvec kartic v enem razdelku
 
-/** Pristajalne strani: slug => (naslov strani, tip vsebine, slog, dogodek bf = Black Friday / cm = Cyber Monday). */
+/** Pristajalne strani: slug => (naslov strani, tip vsebine, slog, dogodek bf = Black Friday / cm = Cyber Monday / bo = bozicna akcija). */
 function noriks_bf_strani() {
     return array(
         'black-friday'        => array( 'naslov' => 'Black Friday',        'tip' => 'vse',       'slog' => 'oranzna', 'dogodek' => 'bf' ),
@@ -42,6 +43,18 @@ function noriks_bf_strani() {
         // 24. 11. 2026: 3x KOMPSFIT (bela, siva, crna) + 3 enojne majice (bela, siva, modra), vse po ceni za kos strani tees
         'black-friday-combo'  => array( 'naslov' => 'Black Friday Combo',  'tip' => 'kombo',     'slog' => 'limeta',  'dogodek' => 'bf' ),
         'cyber-monday-combo'  => array( 'naslov' => 'Cyber Monday Combo',  'tip' => 'kombo',     'slog' => 'cian',    'dogodek' => 'cm' ),
+        // Bozicne strani (3. 12. 2026): kopije BF in CM strani — ista ponudba, cene in kosarica, drugi napisi in videz (dogodek bo).
+        // christmas* = kopije black-friday*, xmas* = kopije cyber-monday*.
+        'christmas'         => array( 'naslov' => 'Χριστουγεννιάτικες προσφορές', 'tip' => 'vse', 'slog' => 'jelka', 'dogodek' => 'bo' ),
+        'christmas-basics'  => array( 'naslov' => 'Χριστουγεννιάτικες προσφορές Basics', 'tip' => 'basics', 'slog' => 'bordo', 'dogodek' => 'bo' ),
+        'christmas-shirts'  => array( 'naslov' => 'Χριστουγεννιάτικες προσφορές Shirts', 'tip' => 'majice', 'slog' => 'noc', 'dogodek' => 'bo' ),
+        'christmas-boxers'  => array( 'naslov' => 'Χριστουγεννιάτικες προσφορές Boxers', 'tip' => 'bokserice', 'slog' => 'sneg', 'dogodek' => 'bo' ),
+        'christmas-top9'    => array( 'naslov' => 'Χριστουγεννιάτικες προσφορές Top 9', 'tip' => 'top9', 'slog' => 'bordo', 'dogodek' => 'bo' ),
+        'christmas-tees'    => array( 'naslov' => 'Χριστουγεννιάτικες προσφορές Tees', 'tip' => 'enojne', 'slog' => 'jelka', 'dogodek' => 'bo' ),
+        'christmas-combo'   => array( 'naslov' => 'Χριστουγεννιάτικες προσφορές Combo', 'tip' => 'kombo', 'slog' => 'noc', 'dogodek' => 'bo' ),
+        'xmas'              => array( 'naslov' => 'Χριστουγεννιάτικες προσφορές', 'tip' => 'novi', 'slog' => 'sneg', 'dogodek' => 'bo' ),
+        'xmas-basics'       => array( 'naslov' => 'Χριστουγεννιάτικες προσφορές Basics', 'tip' => 'oblacila', 'slog' => 'jelka', 'dogodek' => 'bo' ),
+        'xmas-combo'        => array( 'naslov' => 'Χριστουγεννιάτικες προσφορές Combo', 'tip' => 'kombo', 'slog' => 'bordo', 'dogodek' => 'bo' ),
     );
 }
 
@@ -96,6 +109,30 @@ function noriks_bf_l() {
         'sub_ob'     => 'Μπλουζάκια σε τιμές προσφοράς – σε ένα μέρος.',
         'sub_kos'    => 'Όλα τα μπλουζάκια {C} το τεμάχιο – συνδυάστε ελεύθερα χρώματα και μεγέθη.',
         'kos_b'      => 'ΜΟΝΟ {C}',
+    );
+}
+
+/**
+ * Bozicna besedila tega trga (strani z dogodkom bo) — prekrijejo istoimenska besedila iz noriks_bf_l().
+ * o1/o2 = besedi v okvirju, ime = nadnaslovi in trak. {P} = najvecji popust.
+ */
+function noriks_bf_bozic() {
+    return array(
+        'o1'         => 'ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΕΣ',
+        'o2'         => 'ΠΡΟΣΦΟΡΕΣ',
+        'ime'        => 'ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΕΣ ΠΡΟΣΦΟΡΕΣ',
+        'h1'         => 'ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΑ ΔΩΡΑ ΕΩΣ {P} ΦΘΗΝΟΤΕΡΑ!',
+        'sub'        => 'Τα πιο δημοφιλή προϊόντα μας σε χριστουγεννιάτικες τιμές – χαρίστε χαρά στους αγαπημένους σας.',
+        'gumb_hero'  => 'ΔΕΙΤΕ ΤΑ ΔΩΡΑ',
+        'trak_p'     => 'ΕΩΣ {P} ΦΘΗΝΟΤΕΡΑ',
+        'sek_a'      => 'ΤΑ ΚΑΛΥΤΕΡΑ ΔΩΡΑ',
+        'sek_b'      => 'ΓΙΑ ΤΟΥΣ ΑΓΑΠΗΜΕΝΟΥΣ ΣΑΣ',
+        'popust'     => 'Έκπτωση:',
+        'sub2'       => 'Μπλουζάκια και κάλτσες εργασίας σε χριστουγεννιάτικες τιμές – σε ένα μέρος.',
+        'sub_maj'    => 'Μπλουζάκια σε χριστουγεννιάτικες τιμές – επιλέξτε μέγεθος και παραγγείλτε.',
+        'sub_box'    => 'Μπόξερ σε χριστουγεννιάτικες τιμές – επιλέξτε μέγεθος και παραγγείλτε.',
+        'sub_top'    => 'Τα εννέα πιο δημοφιλή προϊόντα μας σε χριστουγεννιάτικες τιμές.',
+        'sub_ob'     => 'Μπλουζάκια σε χριστουγεννιάτικες τιμές – σε ένα μέρος.',
     );
 }
 
@@ -233,7 +270,8 @@ function noriks_bf_cart_item_data( $data, $product_id, $variation_id ) {
     $slug = noriks_bf_trenutna_stran();
     if ( $slug === '' ) { return $data; }
     $strani = noriks_bf_strani();
-    $data['_noriks_bf']       = ( isset( $strani[ $slug ]['dogodek'] ) && $strani[ $slug ]['dogodek'] === 'cm' ) ? 'cyber monday' : 'black friday';
+    $dog = isset( $strani[ $slug ]['dogodek'] ) ? $strani[ $slug ]['dogodek'] : 'bf';
+    $data['_noriks_bf']       = $dog === 'bo' ? 'christmas' : ( $dog === 'cm' ? 'cyber monday' : 'black friday' );
     $data['_noriks_bf_stran'] = $slug;
     if ( isset( $data['_orto_bundle_unit_price'] ) ) {
         // izbirnik paketov: vticnik orto-product ceno vrstice bere iz teh dveh polj
