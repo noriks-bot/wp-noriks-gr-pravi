@@ -23,18 +23,18 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Φτιαγμένα για όλη μέρα στα πόδια</h2>
 <p>Σε αντίθεση με τα σκληρά παπούτσια με σκληρή σόλα, τα NORIKS ShiftClog <strong>ακολουθούν τη φυσική κίνηση του ποδιού</strong>. Η χοντρή μαλακή σόλα απορροφά το βήμα, η φαρδιά μύτη δίνει χώρο στα δάχτυλα και η σόλα σας κρατά ασφαλείς.</p>
-<p>✔ Μαλακή σόλα και απορρόφηση στη φτέρνα<br>✔ Απλώς βάζετε το πόδι – χωρίς κορδόνια<br>✔ Μαύρο, μπεζ και κρεμ, νούμερα 36–47</p>
+<p>✔ Μαλακή σόλα και απορρόφηση στη φτέρνα<br>✔ Απλώς βάζετε το πόδι – χωρίς κορδόνια<br>✔ Μαύρο και μπεζ, νούμερα 36–47</p>
 <p class="fis-exp-author"><strong>Δείτε τα από κοντά</strong><br>Σόλα, ευκαμψία και χρώματα.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Μαλακή σόλα</div><div class="fis-exp-role">Απορρόφηση στη φτέρνα</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-flex.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Εύκαμπτα</div><div class="fis-exp-role">Ακολουθούν κάθε βήμα</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Τρία χρώματα</div><div class="fis-exp-role">Μαύρο, μπεζ και κρεμ</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors-crna-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Δύο χρώματα</div><div class="fis-exp-role">Μαύρο και μπεζ</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Πού να τα φοράτε</p><h2 class="fis-h2 fis-center">Στην κουζίνα, σε βρεγμένο πάτωμα και στον κήπο</h2><div class="fis-thermo-grid">
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-chef.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Όλη η βάρδια στην κουζίνα</div></div>
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-wet.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Σίγουρα σε βρεγμένο πάτωμα</div></div>
-<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Στο σπίτι και στον κήπο</div></div>
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Στο σπίτι και στον κήπο</div></div>
 </div></div></section>
 
 <section class="fis-upg"><div class="fis-wrap"><h2 class="fis-h2 fis-center">Λεπτομέρειες που κάνουν τη διαφορά</h2><div class="fis-upg-grid">
@@ -46,7 +46,7 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Καθαρά σε ένα λεπτό</h2><p>Ξεπλύνετέ τα κάτω από τη βρύση ή σκουπίστε τα με υγρό πανί – και είναι έτοιμα για την επόμενη βάρδια.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-rinse.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">ΣΥΜΦΕΡΕΙ</p><h2 class="fis-h2">Ένα ζευγάρι για δουλειά, ένα για το σπίτι, ένα για τον κήπο</h2><p>Ένα ζευγάρι κοστίζει <span data-price="1">47,99 €</span>. Το πακέτο των 3 ζευγαριών κοστίζει <span data-price="3">101,97 €</span>, δηλαδή μόνο <span data-price="3-unit">33,99 €</span> το ζευγάρι. Με 30 ημέρες για επιστροφή χρημάτων ή αλλαγή μεγέθους.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para-crna-bez.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">ΣΥΜΦΕΡΕΙ</p><h2 class="fis-h2">Ένα ζευγάρι για δουλειά, ένα για το σπίτι, ένα για τον κήπο</h2><p>Ένα ζευγάρι κοστίζει <span data-price="1">47,99 €</span>. Το πακέτο των 3 ζευγαριών κοστίζει <span data-price="3">101,97 €</span>, δηλαδή μόνο <span data-price="3-unit">33,99 €</span> το ζευγάρι. Με 30 ημέρες για επιστροφή χρημάτων ή αλλαγή μεγέθους.</p></div></div></section>
 
 <style>
 /* 2) Video hero */
