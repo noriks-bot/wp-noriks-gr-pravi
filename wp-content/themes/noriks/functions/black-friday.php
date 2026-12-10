@@ -952,7 +952,8 @@ function noriks_bf_po_sku( $zacetek ) {
         $p = wc_get_product( $id );
         if ( ! $p || ! $p->is_type( 'variable' ) || strpos( strtoupper( (string) $p->get_sku() ), $zacetek ) !== 0 ) { continue; }
         // posebni skriti ponudbi (2+5 za obstojece kupce) nista del teh strani; ostali izdelki so vkljuceni tudi, ce so skriti iz kataloga (kot na ostalih straneh) [bozic-bokserice 2026-12-09-b]
-        if ( 'hidden' === $p->get_catalog_visibility() && preg_match( '/^NORIKS-BUNDLE-SHIRTS-BOX-P-(5|4-1)$/', strtoupper( (string) $p->get_sku() ) ) ) { continue; }
+        // 10. 12. 2026: izpusceni sta ne glede na vidnost — na GR je P-5 (ponudba za obstojece kupce) viden v katalogu in je prisel na /christmas-sets/ [bozic-bokserice 2026-12-10]
+        if ( preg_match( '/^NORIKS-BUNDLE-SHIRTS-BOX-P-(5|4-1)$/', strtoupper( (string) $p->get_sku() ) ) ) { continue; }
         $k = noriks_bf_kartica( $p );
         if ( ! $k ) { continue; }
         $k['vrsta'] = $n++;
