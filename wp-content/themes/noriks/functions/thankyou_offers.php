@@ -20,7 +20,7 @@ define( 'NORIKS_TY2_OPTION', 'noriks_ty2_offers_v2' );
 /** Privzete cene po komadu po SKU (veljajo, ce v adminu cena po komadu ni vpisana). */
 function noriks_ty2_default_unit_prices() {
     return array(
-        'NORIKS-SHIRTS-ORTO' => 7.99,
+        'NORIKS-SHIRTS-ORTO' => 4.99,
         'NORIKS-KOMPSFIT'    => 9.99,
         'NORIKS-SLIM'        => 14.99,   // +1 Slim v koraku 1: priblizno 50 % akcijske cene
         // priblizno 50 % akcijske cene, zaokrozeno navzdol
@@ -38,7 +38,7 @@ function noriks_ty2_default_unit_prices() {
  */
 function noriks_ty2_default_pack_prices() {
     return array(
-        'NORIKS-SHIRTS-ORTO' => array( 1 => 7.99, 3 => 19.99, 6 => 34.99 ),
+        'NORIKS-SHIRTS-ORTO' => array( 1 => 4.99, 3 => 12.99, 6 => 22.99 ),
     );
 }
 
@@ -69,8 +69,8 @@ function noriks_ty2_default_offers() {
         array( 'uid' => 'kneefix1',  'sku' => 'NORIKS-KNEEFIX',  'qty' => 1, 'color' => '', 'cat' => '', 'label' => '1x KneeFix νάρθηκας γόνατος', 'img' => '' ),
         array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Μαύρο', 'cat' => '', 'label' => '3x Μαύρα μπλουζάκια', 'img' => 'sku:NORIKS-ALL-BLACK-3-PACK' ),
         array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Μαύρο', 'cat' => '', 'label' => '6x Μαύρα μπλουζάκια', 'img' => 'sku:NORIKS-ALL-BLACK-6-PACK' ),
-        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Μαύρο, Γκρι, Λευκό', 'cat' => '', 'label' => '3x Μπλουζάκια σε διάφορα χρώματα', 'img' => 'sku:NORIKS-MONOCHROME-3-PACK' ),
-        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Μαύρο, Γκρι, Σκούρο μπλε, Πράσινο, Μπεζ, Λευκό', 'cat' => '', 'label' => '6x Μπλουζάκια σε διάφορα χρώματα', 'img' => 'everyday-6X.jpg' ),
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Μαύρο, Σκούρο μπλε, Πράσινο', 'cat' => '', 'label' => '3x Μπλουζάκια σε διάφορα χρώματα', 'img' => 'https://noriks.com/hr/wp-content/uploads/2026/12/ty-majice-mix-3x.jpg' ),
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Πράσινο, Σκούρο μπλε, Μαύρο', 'cat' => '', 'label' => '6x Μπλουζάκια σε διάφορα χρώματα', 'img' => 'https://noriks.com/hr/wp-content/uploads/2026/12/ty-majice-mix-6x.jpg' ),
         array( 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 1, 'color' => 'Μαύρο', 'cat' => '', 'label' => '1x Μαύρο FIT μπλουζάκι συμπίεσης', 'img' => '' ),
         array( 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 3, 'color' => 'Μαύρο', 'cat' => '', 'label' => '3x Μαύρα FIT μπλουζάκια συμπίεσης', 'img' => '' )
     );
@@ -503,7 +503,7 @@ function noriks_ty2_bf_kompsfit_cards( $order ) {
 /** Vrstice koraka 2 za preizkus: 1x crna majica + crne majice naprej, brez KOMPSFIT. */
 function noriks_ty2_bf_kompsfit_vrstice( $rows, $order ) {
     if ( ! noriks_ty2_bf_kompsfit_aktiven( $order ) ) { return $rows; }
-    $crne = array( array( 'uid' => 'bfmajica1', 'active' => 1, 'sku' => 'NORIKS-ONE-BLACK', 'qty' => 1, 'color' => '', 'cat' => '', 'label' => '1x Μαύρο μπλουζάκι', 'img' => 'https://noriks.com/hr/wp-content/uploads/2025/09/black-1.jpg', 'unit' => '', 'price' => 7.99 ) );   // ista enojna crna majica in cena kot v koraku 1
+    $crne = array( array( 'uid' => 'bfmajica1', 'active' => 1, 'sku' => 'NORIKS-ONE-BLACK', 'qty' => 1, 'color' => '', 'cat' => '', 'label' => '1x Μαύρο μπλουζάκι', 'img' => 'https://noriks.com/hr/wp-content/uploads/2025/09/black-1.jpg', 'unit' => '', 'price' => 4.99 ) );   // ista enojna crna majica in cena kot v koraku 1
     $ostale = array();
     foreach ( $rows as $r ) {
         $sku = strtoupper( (string) ( $r['sku'] ?? '' ) );
